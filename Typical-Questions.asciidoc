@@ -1,0 +1,24 @@
+== Questions
+
+. Tell me a ​{character}​ quote
+. give me a line by ​{character}​
+. Can ​{character}​ use the force
+. Is ​{character}​ force-sensitive
+. was ​{character}​ a jedi
+. was ​{character}​ a sith
+. Was ​{character}​ on the Light or Dark side of the force
+. what color is ​{character}​ lightsaber
+. what's the color of ​{character}​ lightsaber
+. what planet is ​{character}​ from
+. what is ​{character}​ planet
+
+== Supported characters
+
+. Yoda
+. Luke Skywalker
+. Darth Vader
+. Obi-wan Kenobi
+. Han Solo
+. Princess Leia
+. Emperor Palpatine
+. Kylo Ren

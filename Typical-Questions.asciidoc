@@ -22,3 +22,6 @@
 . Princess Leia
 . Emperor Palpatine
 . Kylo Ren
+
+File bugs at https://github.com/arun-gupta/chatbot/issues if something does not work. Include what you said/asked and what was the response.
+

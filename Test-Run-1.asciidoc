@@ -1,3 +1,4 @@
+```
 tell me a Kylo Ren quote
 An error has occurred: Invalid Lambda Response: Received error response from Lambda: Unhandled
 tell me a yoda quote
@@ -104,3 +105,4 @@ give me a quote from kylo ren
 Here is a quote from Kylo Ren: Han Solo. I've been waiting for this day for a long time
 give me a quote by emperor palpatine
 Here is a quote from Emperor Palpatine: A Master without an apprentice is a Master of nothing
+```
